@@ -1,0 +1,14 @@
+Axis: X
+  SineGain: 1.042071626191636
+  SineOffset(mV): 1.785152183345718
+  CosineGain: 1.049592418457833
+  CosineOffset(mV): 2.497587480627408
+  Phase(degrees): 0.12260773438018736
+
+Axis: Y
+  SineGain: 1.096629437306939
+  SineOffset(mV): 0.24307748429069714
+  CosineGain: 1.1119696882450931
+  CosineOffset(mV): 2.440321892505126
+  Phase(degrees): 0.07456230182579726
+

@@ -1,0 +1,102 @@
+================================================================================
+                           EASYTUNE ANALYSIS RESULTS
+================================================================================
+Generated: 2025-07-09 13:06:20
+FR File: test-X-NE Corner-Verification.fr
+Success: YES
+Logs: \\aerofile\Files\USA\Order Information\100000 Test\EasyTune\EasyTune Logs\X_EasyTune 2025.07.09 13.06.16.zip
+================================================================================
+
+CONTROLLER PROPERTIES COMPARISON
+--------------------------------------------------
+Property                  Shaped          Original        Change    
+--------------------------------------------------
+Drive_Type                DriveType.Servo DriveType.Servo SAME      
+K                         7.802           4.778           +3.024    
+Kip                       11.620          19.090          -7.470    
+Kip2                      0.000           0.000           0.000     
+Kiv                       23.230          38.170          -14.940   
+Kpv                       1.000           1.000           0.000     
+Kv                        1.000           1.000           0.000     
+Ksi1                      0.000           0.000           0.000     
+Ksi2                      0.000           0.000           0.000     
+Servo_Filters             2               2               0         
+Servo_Loop_Gain_Normalization_Factor 356300000.000   356300000.000   0.000     
+Enhanced_Tracking_Control 0.0             0.0             0.0Hz     
+Pff                       0.000           0.000           0.000     
+Vff                       0.000           0.000           0.000     
+Aff                       0.000           10.610          -10.610   
+Jff                       0.000           0.000           0.000     
+Sff                       0.000           0.000           0.000     
+Feedforward_Advance__ms   0.362           0.349           +0.013    
+Feedforward_Filters       1               1               0         
+Feedforward_Gain_Normalization_Factor 1.000           356300000000.000 -356299999999.000
+Is_Dual_loop              0.000           0.000           0.000     
+Alpha                     0.000           0.000           0.000     
+Drive_Frequency__hz       20000.000       20000.000       0.000     
+Counts_Per_Unit           1000.000        10000000.000    -9999000.000
+
+
+DETAILED FILTER ANALYSIS
+--------------------------------------------------
+
+Servo_Filters:
+
+  Shaped Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+      Filter 1:
+        Type: Notch
+        Center Frequency: 1004.760
+        Width: 131.000
+        Depth: 20.960
+
+  Original Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+      Filter 1:
+        Type: Notch
+        Center Frequency: 1004.760
+        Width: 131.000
+        Depth: 20.960
+
+Feedforward_Filters:
+
+  Shaped Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+
+  Original Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+
+
+ENHANCED TRACKING ANALYSIS
+--------------------------------------------------
+Property             Setup        Bandwidth    Scale     
+--------------------------------------------------
+Shaped Enhanced_Tracking_Control:
+  Current            ETC_Setup.Disabled 0.0          0.000     
+  Original           ETC_Setup.Disabled 0.0          0.000     
+
+STABILITY ANALYSIS
+--------------------------------------------------
+Gain Margin:       -12.8 dB @ 29.5 Hz
+Phase Margin:      39.5 degrees @ 77.3 Hz
+Sensitivity:       3.6 dB @ 79.0 Hz
+
+PLANT vs INVERSE FEEDFORWARD ANALYSIS
+--------------------------------------------------
+Center Frequency:           89.9 Hz
+Center Magnitude Diff:     0.4 dB (above plant)
+Slope Difference:          -0.6 dB/decade (shallower than plant)
+Plant Slope:               -39.4 dB/decade
+Inverse FF Slope:          -40.0 dB/decade
+
+================================================================================
+                              END OF REPORT
+================================================================================

@@ -1,0 +1,97 @@
+================================================================================
+                           EASYTUNE ANALYSIS RESULTS
+================================================================================
+Generated: 2025-07-09 13:01:54
+FR File: test-X-Center Init.fr
+Success: YES
+Logs: \\aerofile\Files\USA\Order Information\100000 Test\EasyTune\EasyTune Logs\X_EasyTune 2025.07.09 13.01.53.zip
+================================================================================
+
+CONTROLLER PROPERTIES COMPARISON
+--------------------------------------------------
+Property                  Shaped          Original        Change    
+--------------------------------------------------
+Drive_Type                DriveType.Servo DriveType.Servo SAME      
+K                         4.778           3.570           +1.208    
+Kip                       19.090          14.400          +4.690    
+Kip2                      0.000           0.000           0.000     
+Kiv                       38.170          28.700          +9.470    
+Kpv                       1.000           1.000           0.000     
+Kv                        1.000           1.000           0.000     
+Ksi1                      0.000           0.000           0.000     
+Ksi2                      0.000           0.000           0.000     
+Servo_Filters             2               1               +1        
+Servo_Loop_Gain_Normalization_Factor 356300000.000   356300000.000   0.000     
+Enhanced_Tracking_Control 0.0             0.0             0.0Hz     
+Pff                       0.000           0.000           0.000     
+Vff                       0.000           0.000           0.000     
+Aff                       0.000           10.800          -10.800   
+Jff                       0.000           0.000           0.000     
+Sff                       0.000           0.000           0.000     
+Feedforward_Advance__ms   0.349           0.500           -0.151    
+Feedforward_Filters       1               1               0         
+Feedforward_Gain_Normalization_Factor 1.000           356300000000.000 -356299999999.000
+Is_Dual_loop              0.000           0.000           0.000     
+Alpha                     0.000           0.000           0.000     
+Drive_Frequency__hz       20000.000       20000.000       0.000     
+Counts_Per_Unit           1000.000        10000000.000    -9999000.000
+
+
+DETAILED FILTER ANALYSIS
+--------------------------------------------------
+
+Servo_Filters:
+
+  Shaped Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+      Filter 1:
+        Type: Notch
+        Center Frequency: 1004.760
+        Width: 131.000
+        Depth: 20.960
+
+  Original Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+
+Feedforward_Filters:
+
+  Shaped Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+
+  Original Configuration:
+      Filter 0:
+        Type: Low_Pass
+        Cutoff Frequency: 1000.000
+
+
+ENHANCED TRACKING ANALYSIS
+--------------------------------------------------
+Property             Setup        Bandwidth    Scale     
+--------------------------------------------------
+Shaped Enhanced_Tracking_Control:
+  Current            ETC_Setup.Disabled 0.0          0.000     
+  Original           ETC_Setup.Disabled 0.0          0.000     
+
+STABILITY ANALYSIS
+--------------------------------------------------
+Gain Margin:       10.4 dB @ 976.7 Hz
+Phase Margin:      44.7 degrees @ 60.3 Hz
+Sensitivity:       3.3 dB @ 979.8 Hz
+
+PLANT vs INVERSE FEEDFORWARD ANALYSIS
+--------------------------------------------------
+Center Frequency:           89.9 Hz
+Center Magnitude Diff:     -0.2 dB (below plant)
+Slope Difference:          -0.3 dB/decade (shallower than plant)
+Plant Slope:               -39.7 dB/decade
+Inverse FF Slope:          -40.0 dB/decade
+
+================================================================================
+                              END OF REPORT
+================================================================================
